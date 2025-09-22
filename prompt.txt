@@ -1,0 +1,12 @@
+Build a single-page micro-dashboard that loads a tiny event JSON and surfaces basic analytics + a place to compose an LLM prompt that would summarize insights. and React for frontent , Node js for backend and mongodb for database.
+[
+  {"ts":"2025-09-01T10:00:00Z","userId":"u1","action":"impression","meta":{"page":"home"}},
+  {"ts":"2025-09-01T10:00:02Z","userId":"u1","action":"click","meta":{"target":"hero-cta"}},
+  {"ts":"2025-09-01T10:01:12Z","userId":"u2","action":"impression","meta":{"page":"home"}},
+  {"ts":"2025-09-01T10:01:14Z","userId":"u2","action":"scroll","meta":{"depth":"50%"}},
+  {"ts":"2025-09-01T10:02:41Z","userId":"u3","action":"impression","meta":{"page":"pricing"}},
+  {"ts":"2025-09-01T10:02:45Z","userId":"u3","action":"click","meta":{"target":"pricing-cta"}},
+  {"ts":"2025-09-01T10:03:10Z","userId":"u1","action":"scroll","meta":{"depth":"90%"}},
+  {"ts":"2025-09-01T10:04:00Z","userId":"u2","action":"click","meta":{"target":"hero-cta"}}
+]
+
